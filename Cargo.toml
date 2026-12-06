@@ -1,0 +1,32 @@
+[package]
+name = "kotose"
+version = "0.1.0"
+authors = ["koto2730oss"]
+license = "MIT"
+description = "Retro-style sound effect generator"
+edition = "2024"
+
+[dependencies]
+eframe = "0.36.1"
+egui = "0.36.1"
+hound = "3.5.1"
+rand = "0.8"
+rfd = "0.17.2"
+rodio = "0.22.2"
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
+
+[target."cfg(windows)".build-dependencies]
+winres = "0.1.12"
+
+[package.metadata.packager]
+product-name = "kotose"
+authors = ["koto2730oss"]
+identifier = "com.koto2730.kotose"
+icons = ["icon.ico", "icon-source.png"]
+
+[package.metadata.deb]
+maintainer = "koto2730oss"
+
